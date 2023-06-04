@@ -1,9 +1,11 @@
 # 认识网页
 
-1. 网站是指在因特网上根据一定的规则，使用 HTML 等制作的用于展示特定内容相关的网页集合。
-2. 网页是网站中的一“页”，通常是 HTML 格式的文件，它要通过浏览器来阅读。
+1. **网站**是指在因特网上根据一定的规则，使用 HTML 等制作的用于展示特定内容相关的网页集合。
+2. **网页**是网站中的一“页”，通常是 **HTML 格式的文件**，它要通过浏览器来阅读。
 
 **网页主要由文字、图片、音频、视频和超链接等元素构成。**
+
+**HTML**指的是**超文本标记语言**（**Hyper Text Markup Language**），它是用来描述网页的一种语言。
 
 **HTML 不是一种编程语言，而是一种标记语言** (markup language)，是网页制作所必备的。用于按不同标签声明网页中的内容。
 
@@ -114,7 +116,7 @@ iOS以及WP7平台上，由于系统原因，系统大部分自带浏览器内�
 渲染引擎不同，导致解析相同代码时的**速度、性能、效果也不同**
 谷歌浏览器的渲染引擎速度快、性能高、效果好，所以更吸引用户的喜爱(推荐)
 
-# Web标准（重点）
+## Web标准（重点）
 
 **为什么需要web标准？**
 
@@ -305,7 +307,7 @@ body 元素包含文档的所有内容（比如文本、超链接、图像、表
 
 ## lang语言种类
 
-```text
+```html
 <html lang="zh-CN">
 ```
 
@@ -325,7 +327,7 @@ body 元素包含文档的所有内容（比如文本、超链接、图像、表
 
 ## 字符集
 
-```
+```html
 <meta charset="UTF-8" />
 ```
 
@@ -350,31 +352,31 @@ Meta标记用于定义文件信息，对网页文件进行说明，便于搜索�
 
 **设置关键字：**
 
-```
+```html
 <meta name=”word” Content=”value”>多个关键字内容之间可以用“，”分隔
 ```
 
 **设置描述：**
 
-```
+```html
 <meta name="description" Content="value">
 ```
 
 **设置作者：**
 
-```
+```html
 <meta name="author" Content="作者名">
 ```
 
 **设置字符集：**
 
-```
+```html
 <meta charset="UTF-8" />
 ```
 
 **设置页面定时跳转：**
 
-```
+```yacas
 metahttp-equiv=”refresh"content="2;URL=http://www.qq.cn/”
 ```
 
@@ -433,7 +435,7 @@ http、https、file、mailto、 ftp、 迅雷协议等..
 
 超文本传输协议,访问的是远程的网络资源,格式是http://
 
-```text
+```yacas
 https://www.houdunren.com/edu/front/lesson/298.html
 ```
 
@@ -448,7 +450,7 @@ https://www.houdunren.com/edu/front/lesson/298.html
 
 访问的是电子邮件地址，格式是mailto
 
-```html
+```yacas
 mailto:2300071698@qq.com
 ```
 
@@ -456,7 +458,7 @@ mailto:2300071698@qq.com
 
 访问发是共享的文件资源，格式是ftp://
 
-```html
+```yacas
 ftp://ftp.houdunren.com/download/php.pdf
 ```
 
@@ -522,7 +524,7 @@ Url在线编码的工具: http://tool chinaz. com/Tools/URLEncode. aspx
 
 标题使用 `h1 ~ h6` 来定义，用于突出显示文档内容。
 
-```
+```html
 <h1>、<h2>、<h3>、<h4>、<h5>和<h6>
 ```
 
@@ -623,7 +625,7 @@ header网页头部、nav网页导航、footer网页底部、aside网页侧边栏
 
 ## 不常用语义标签（了解）
 
-```
+```yacas
 <var>定义变量。
 <code>定义计算机代码。
 <pre>定义预格式文本。原样显示文本内容包括空白、换行等。
@@ -747,7 +749,7 @@ cd C:\Users\malunmac\ 直接到c盘的一个具体位置， 这就是绝对路�
 
 **相对路径是指相对当前目录的地址**
 
-```
+```yacas
 # 同级目录直接写:目标文件名字!
 2.html
 # 下级目录直接写:文件夹名/目标文件名字!
@@ -782,7 +784,7 @@ block/user.html
 
 shift+alt+a 生成一个空的注释
 
-```text
+```html
 <!-- 这是一个标题 START -->
 <h1>注释</h1>
 <!-- 这是一个标题 END -->
@@ -834,7 +836,7 @@ shift+alt+a 生成一个空的注释
 
 当前文档与目标文档在同一站点内
 
-```
+```html
 <a href=目标文档位置及全称>
 ```
 
@@ -842,7 +844,7 @@ shift+alt+a 生成一个空的注释
 
 当前文档与目标文档不在同一站点内
 
-```
+```html
 <a href=URL(网址)>
 ```
 
@@ -850,7 +852,7 @@ shift+alt+a 生成一个空的注释
 
 并允许访问者向指定的地址发送邮件。
 
-```
+```html
 <a href="mailto:1328370126@qq.com">给我发送邮件</a>
 ```
 
@@ -862,20 +864,20 @@ shift+alt+a 生成一个空的注释
 
 创建锚点：
 
-```
+```html
 <h2 id="锚点名称">显示内容</h2>或
 <a name="锚点名称"></a>
 ```
 
 链接锚点：
 
-```
+```html
 <a href="#锚点名称">显示内容</a>
 ```
 
 也可以跳转到不同页面的锚点
 
-```
+```html
 <a href="article.html#comment-1">跳转到评论区</a>
 ```
 
@@ -883,7 +885,7 @@ shift+alt+a 生成一个空的注释
 
 点击以下链接后，手机会询问用户是否拨打电话。
 
-```text
+```html
 <a href="tel:99999999999">联系客服</a>
 ```
 
@@ -891,7 +893,7 @@ shift+alt+a 生成一个空的注释
 
 默认情况下使用链接可以下载浏览器无法处理的文件，如果下载图片需要后台语言告之浏览器`mime`类型
 
-```text
+```html
 <a href="https://www.hdcms.com/HDCMS-201905072207.zip">下载HDCMS</a>
 ```
 
@@ -899,7 +901,7 @@ shift+alt+a 生成一个空的注释
 
 就是没有目标端点的链接。建议写两个##，防止网页跳转到顶部
 
-```
+```html
 <a href="#">显示内容</a>
 ```
 
@@ -909,7 +911,7 @@ shift+alt+a 生成一个空的注释
 
 常用的脚本链接:
 
-```
+```html
 例: <a href=javascrpit:alert('hello world')”)>弹出弹窗</a>`
 <a href=onclick="alert('hello world')”)>弹出弹窗</a>`
 ```
@@ -920,7 +922,7 @@ shift+alt+a 生成一个空的注释
 
 ### base 标签	基本的
 
-```
+```html
 <base target="_blank">
 ```
 
@@ -936,7 +938,7 @@ HTML的空格合并现象
 
 如果在html代码中同时并列出现多个空格、换行、缩进等，最终浏览器只会解析出一个空格
 
-```
+```yacas
 空格	&nbsp;
 版权号	&copy;
 注册商标	&reg;
@@ -1070,7 +1072,7 @@ lower-alpha (小写英文字母)、upper-alpha (大写英文字母)
 
 在上面的语法中包含三对HTML标签，分别为 &lt;table&gt;</table&gt;、&lt;tr&gt;</tr&gt;、&lt;td&gt;</td&gt;，他们是创建表格的基本标签，缺一不可，下面对他们进行具体地解释
 
-```
+```yacas
 1. table用于定义一个表格。
 2. tr用于定义表格中的一行，必须嵌套在 table标签中，在table中包含几对tr，就有几行表格。
 3. td/td：用于定义表格中的单元格，必须嵌套在<tr></tr>标签中，一对 <tr></tr>中包含几对<td></td>，就表示该行中有多少列（或多少个单元格）。
@@ -1078,7 +1080,7 @@ lower-alpha (小写英文字母)、upper-alpha (大写英文字母)
 
 注意：
 
-```
+```yacas
 1. <tr></tr>中只能嵌套<td></td>
 2. <td></td>标签，他就像一个容器，可以容纳所有的元素
 ```
@@ -1107,7 +1109,7 @@ caption 标签必须紧随 table 标签之后。您只能对每个表格定义�
 
 在使用表格进行布局时，可以将表格划分为头部、主体和页脚（页脚有兼容性问题）使语义更加清晰，具体如下所示：
 
-```
+```yacas
 <thead></thead>：用于定义表格的头部。
 必须位于<table></table> 标签中，一般包含网页的logo和导航等头部信息。
 <tbody></tbody>：用于定义表格的主体。
@@ -1463,14 +1465,17 @@ input表单的输入值选项列表
 
    在文件上传中使用 accept 属性，本例中的输入字段可以接受 GIF 和 JPEG 两种图像：
 
+   ```html
    <form>
      <input type="file" name="pic" id="pic" accept="image/gif, image/jpeg" />
    </form>
+   ```
 
+   
    如果不限制图像的格式，可以写为：accept="image/*"。
-
+   
    **accept 属性只能与 <input type="file"> 配合使用。**它规定能够通过文件上传进行提交的文件类型。
-
+   
    **提示：**请避免使用该属性。应该在服务器端验证文件上传。
 
 **注意：  每个表单都应该有自己表单域。**
@@ -1480,12 +1485,12 @@ input表单的输入值选项列表
 <fieldset>将表单内容的一部分打包，生成一组相关表单的字段。	**表单元素组**
 <legend>标签为feldset元素定义标题。
 
-## 内联框架（了解）
+## 内联框架（已废弃）
 
 iframe标签，元素会创建包含另外一个文档
 的内联框架(即行内框架)
 
-```
+```html
 <iframe name="frame1" src="http://www.baidu.com"width="800"height="500" frameborder="1"></iframe>
 <a href="http://www.baidu.com" target="frame1">
 ```
@@ -1615,9 +1620,13 @@ HTML5的新增特性主要是针对于以前的不足，增加了一些**新的�
 
 ## 字符设定
 
-- <meta http-equiv="charset" content="utf-8">：HTML与XHTML中建议这样去写
+```html
+<!--	HTML与XHTML中建议这样去写	-->
+<meta http-equiv="charset" content="utf-8">：
 
-- <meta charset="utf-8">：HTML5的标签中建议这样去写
+<!--	HTML5的标签中建议这样去写	-->
+<meta charset="utf-8">：
+```
 
 ## HTML5语法规范
 
@@ -1627,13 +1636,13 @@ HTML5在语法规范上也做了比较大的调整，去除了许多冗余的内
 
 1. 简洁的文档声明。
 
+```yacas
 //HTML5的文档声明
-
 <!--	 <!DOCTYPE html>	-->
 
 //下面是以前的4.01过渡版本的文档声明
-
 <!-- <!DOCTYPE HTML PUBLIC"-//W3C//DTD HTML4.01Transitional//EN""http://www.w3.org/TR/html4/loose.dtd">	-->
+```
 
 1. 标签支持大写和小写。
 
@@ -1643,49 +1652,51 @@ HTML5在语法规范上也做了比较大的调整，去除了许多冗余的内
 
 建议：所有的标签都有关闭，空标签也建议关闭。 对自己来说至少要做到统一。比如：空标签要么都关闭要么都不关闭。
 
-<!--空标签可以不关闭-->
- <img src="" >
+```html
+ <!--空标签可以不关闭-->
+<img src="" >
  <!--空标签也可以关闭-->
  <img src="" />
+```
 
 1. 双标签可以省略结束标签。但是建议永远不要省略，因为浏览器在自动给你补齐的时候，可能并不是你想要的。
 
+```htmL
 <!--在html5中，这是完全合法的。 只有开始标签没有结束标签-->
-
- <div id=box>
-
+<div id=box>
+```
 
 1. 属性值双引号(“”)或单引号(”)均可以省略。
 
 建议：不要省略双引号和单引号
 
-<!--属性值的引号可以省略。 但是有一点例外：属性值如果有空格的时候，则引号不能省略，比如多个类名-->
-
- <div id=box></div>
+```HTML
+ <!--属性值的引号可以省略。 但是有一点例外：属性值如果有空格的时候，则引号不能省略，比如多个类名-->
+<div id=box></div>
+```
 
 1. script、style、link标签的type属性可以省略。
 
+```HTML
 <!--属性 type="text/css" 可以省略-->
-
  <style></style>
 
  <!-- type="text/javascript" 可以省略-->
-
  <script></script>
 
  <!-- type="text/css" 可以省略-->
  <link rel="stylesheet" href=""/>
+```
 
 1. 更简单方法指定字符编码
 
+```HTML
 <!--HTML5指定页面字符编码的方式-->
-
  <meta charset="UTF-8">
 
-
 <!--以前的版本指定页面字符编码的方式-->
-
  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> 
+```
 
 1. html、head、body可以完全省略。
 
@@ -1748,7 +1759,7 @@ article元素代表文档、页面或应用程序中**独立的**、完整的、
 
 section元素用于对网站或应用程序中页面上的内容进行**分块**。一个section元素通常由内容及其标题组成。但section元素并非一个普通的容器元素;当一个容器需要被直接定义样式或通过脚本定义行为时，推荐使用div而非section元素。
 
-```
+```yacas
 <article>元素与<section>元素很容易混淆。
 ```
 
@@ -1867,7 +1878,9 @@ HTML对声音格式文件也提供了很好的支持。
 
 语法
 
+```HTML
 <audio src="文件地址" controls="controls"></audio>
+```
 
 **autoplay**	自动播放
 
@@ -1887,7 +1900,7 @@ HTML对声音格式文件也提供了很好的支持。
 source元素可以为同一个媒体数据指定多个播放格式与编码方式，以确保浏览器可以从中选择一种自己支持的播放格式进行播放。选择**顺序自上而下，直到选择到所支持的格式为止。**
 使用方法：
 
-```
+```HTML
 <video>
  <source src="video.m4v" type="video/mp4" />
  <source src="video.webm" type="video/webm" />
@@ -1920,7 +1933,7 @@ mp4(.mp4)格式的视频 IE9.0+ 、Safari3.1+ 、iso3.0 、Android2.3+
 
 在表单特别复杂的时候比较有用。
 
-```
+```HTML
 <form id="testform"> 
 	<input type="text">
 </form>
@@ -1965,11 +1978,12 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
 
 **注意：不同的浏览器警告信息是不同的。**
 
+```HTML
 <form action="#">
    <input type="email">
    <p><input type="submit"></p>
 </form>
-
+```
 
 #### 时间相关类型
 
@@ -1995,11 +2009,12 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
 只能输入数字。(小数点是可以)
 也可以添加属性min和max来限制输入的数字的范围。
 
+```HTML
 <form action="#">
    <input type="number" min="10" max="30">
    <p><input type="submit"></p>
 </form>
-
+```
 
 #### **tel类型**
 
@@ -2010,6 +2025,7 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
 
 专为用户输入搜索查询而设计的文本字段。功能上与 `text` 输入相同, 但是可以通过 `user agent` 进行不同样式的设置。
 
+```HTML
 <form action=""
 " method=" post">
 <input type="search" name="houdunren" list=" lesson"/>
@@ -2019,7 +2035,7 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
 <option va lue="CSS">美化网页样式</option>
 </datalist>
 </ form>
-
+```
 
 
 #### **color类型**
@@ -2032,6 +2048,7 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
 
 这个滑动条最大的不便是不给用户展示当前的进度。如果非要显示进度只能通过js来完成。
 
+```HTML
 <form action="#" method="get">
    <p>30</p>
    <input type="range" name="a" min="0" max="100" value="30" onchange="show(this);">
@@ -2043,7 +2060,7 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
      p.innerHTML = ele.value;
    }
  </script>
-
+```
 
 ### 综合案例
 
@@ -2129,11 +2146,12 @@ HTML5 新增了很多输入类型，它们最大的作用就是可以限制用�
 
 可以通过::伪元素修改placeholder里的字体颜色
 
+```HTML
 <form action="#">
    <input type="text" placeholder="请输入你的账号">
    <input type="submit" value="提交">
  </form>
-
+```
 
 #### **autofocus**属性（*）
 
@@ -2161,11 +2179,12 @@ autocomplete属性有两个值：**on和 off。**
 
 写法：disabled或disabled=”disabled”
 
+```HTML
 <form action="#">
    <input type="text">
    <input type="button" value="我是被禁用的按钮" disabled>
  </form>
-
+```
 
 #### **readonly**属性（*）
 
@@ -2187,10 +2206,13 @@ required只写属性名可以不写属性值，如果写属性值就和属性名
 
 required=”rquired”
 
+```HTML
 <form action="#">
    <input type="text" placeholder="请输入你的账号" required>
    <input type="submit" value="提交">
  </form>
+```
+
 
 #### optional属性（*）
 
@@ -2231,12 +2253,13 @@ required=”rquired”
 
 只需要在响应的表单元素(input)中添加属性title，他的值就是自定义的提示信息
 
+```HTML
 <form action="#">
    <input type="tel" pattern="1[3578]\d{9}" placeholder="请输入11手机号码"
    title="你神经病，你家的电话是这个格式啊">
    <input type="submit">
  </form>
-
+```
 
 #### SelectionDirection属性
 
@@ -2260,7 +2283,7 @@ figure元素的内容应该与主内容相关，同时元素的位置相对于�
 
 以前添加图片列表经常这样写：
 
-```
+```HTML
 <li>
 <p>这个是个美女图片</P><img src="" />
 </li>
@@ -2268,7 +2291,7 @@ figure元素的内容应该与主内容相关，同时元素的位置相对于�
 
 上面这种写法明显没有语义。使用figure可以增加语义。使用<figure>替换掉<li>
 
-```
+```HTML
 <figure>
   <p>这个是美女图片</p>
   <img src="meinv.jpg" />
@@ -2323,6 +2346,7 @@ progress主要支持三个可选的属性：max，value和form
 
 <progress max="100"></progress>
 
+```HTML
  <script type="text/javascript">
    var pro = document.getElementsByTagName("progress")[0];
    var i = 0;
@@ -2333,7 +2357,7 @@ progress主要支持三个可选的属性：max，value和form
      setTimeout(step, 100);
    }, 100)
  </script>
-
+```
 
 meter元素规定范围内的数值量
 
@@ -2385,7 +2409,7 @@ meter元素规定范围内的数值量
 
 **bdo**标签可**覆盖默认文本方向**
 
-```
+```HTML
 span{ direction: rtl; unicode-bidi:bidi-override;}
 <ruby>
 	寒<rt>han</rt>冬
